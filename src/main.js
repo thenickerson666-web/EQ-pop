@@ -148,19 +148,6 @@ function characterMenu() {
   }));
 }
 
-function trayIcon() {
-  const size = 16;
-  const buf = Buffer.alloc(size * size * 4);
-  const heights = [6, 11, 15, 9];
-  for (let x = 0; x < size; x++) {
-    for (let y = 0; y < size; y++) {
-      const on = x % 4 !== 3 && y >= size - heights[Math.floor(x / 4)];
-      buf.set(on ? [80, 205, 255, 255] : [0, 0, 0, 0], (y * size + x) * 4); // BGRA
-    }
-  }
-  return nativeImage.createFromBitmap(buf, { width: size, height: size });
-}
-
 if (!app.requestSingleInstanceLock()) app.quit();
 
 app.whenReady().then(() => {
@@ -192,7 +179,7 @@ app.whenReady().then(() => {
     }
   });
 
-  tray = new Tray(trayIcon());
+  tray = new Tray(nativeImage.createFromPath(path.join(__dirname, 'icon.png')));
   tray.setToolTip('EQ Pop');
   // the window stays hidden until music plays: say so once
   const welcomed = path.join(app.getPath('userData'), 'welcomed');

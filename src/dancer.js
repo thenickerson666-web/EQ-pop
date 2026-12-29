@@ -75,6 +75,8 @@ function cutCell(img, sx, sy, w, h, mayHavePole) {
 async function loadDancer() {
   const mids = {}; // in-between frames by the name of the sheet they belong to
   const sheets = {};
+  // a sheet drawn smaller or bigger than the rest is corrected in theme.json: "scale": { "hard_a": 1.25 }
+  const scale = (await window.app.theme())?.scale || {};
   for (const { name, url } of await window.app.sheets()) {
     try {
       const img = await loadImage(url);
@@ -114,10 +116,11 @@ async function loadDancer() {
     const mid = mids[key];
     const full = mid ? frames.flatMap((f, i) => (mid[i] ? [f, mid[i]] : [f])) : frames;
     full.key = key;
+    full.forEach((f) => { f.scale = scale[key] || 1; });
     (key.startsWith('calm') ? dancer.calm : dancer.hard).push(full);
   }
   // one scale for every sheet, so she never changes size between poses
-  dancer.tallest = Math.max(0, ...dancer.calm.concat(dancer.hard, dancer.tap ? [dancer.tap] : []).flat().map((f) => f.height + f.lift));
+  dancer.tallest = Math.max(0, ...dancer.calm.concat(dancer.hard, dancer.tap ? [dancer.tap] : []).flat().map((f) => (f.height + f.lift) * (f.scale || 1)));
   dancer.ready = dancer.tallest > 0;
 }
 
@@ -202,11 +205,13 @@ function drawDancer(ctx, step, rage, x, floor, height, beats) {
   // close-up on the last two beats of every other phrase
   const closeUp = !f.pole && dancer.hot && phrase % 2 === 1 && since % PHRASE >= PHRASE - 2;
   const zoom = closeUp ? 1.5 : 1 + sound.beat * 0.04 * wild;
-  const k = height / dancer.tallest * zoom;
+  const unit = height / dancer.tallest * zoom;
+  const k = unit * (f.scale || 1);
   const px = x + sway;
   const py = floor - hop + (closeUp ? height * 0.42 : 0);
 
   const paint = (image, frame, atX, atY, turn) => {
+    const k = unit * (frame.scale || 1); // the echoes may come from another sheet
     ctx.save();
     ctx.translate(Math.round(atX), Math.round(atY));
     ctx.rotate(turn);

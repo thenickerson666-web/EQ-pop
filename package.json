@@ -1,7 +1,7 @@
 {
   "name": "eq-pop",
   "productName": "EQ Pop",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",

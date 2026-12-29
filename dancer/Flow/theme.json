@@ -1,0 +1,11 @@
+{
+  "title": "FLOW",
+  "scale": { "hard_a": 1.25, "hard_b": 1.2, "hard_c": 1.17 },
+  "lights": ["#ff7f61", "#ffd6a5", "#b5468a"],
+  "colors": {
+    "bg": "#c8556a", "lane": "#b84a62", "bar": "#3a1436", "edge": "#e08a78", "ink": "#1c0a18",
+    "white": "#fff7ef", "light": "#ffe0d0", "yellow": "#ffcf8a", "gold": "#f4a58a",
+    "orange": "#ff6f4d", "red": "#c2303f", "dark": "#5c1428", "green": "#ffd6a5",
+    "purple": "#5a2050", "night": "#220c20"
+  }
+}
