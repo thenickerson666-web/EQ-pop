@@ -1,0 +1,11 @@
+{
+  "title": "J-POP",
+  "penlights": true,
+  "lights": ["#7fd4ff", "#ffffff", "#ff5a6e"],
+  "colors": {
+    "bg": "#6fbdf0", "lane": "#5cadE4", "bar": "#173a6b", "edge": "#4f8fd6", "ink": "#0c1c3a",
+    "white": "#ffffff", "light": "#e6f6ff", "yellow": "#fff08a", "gold": "#ffd1dc",
+    "orange": "#ff5a6e", "red": "#d42a45", "dark": "#7a1630", "green": "#7fe8ff",
+    "purple": "#24508c", "night": "#0e2247"
+  }
+}

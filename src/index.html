@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'">
+<title>EQ Pop</title>
+<style>
+  html, body { margin: 0; overflow: hidden; background: #2a5fe8; }
+  canvas { display: block; width: 100vw; height: 100vh; image-rendering: pixelated; -webkit-app-region: drag; }
+  #close { position: fixed; top: 0; right: 0; width: 8vw; height: 8vw; -webkit-app-region: no-drag; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c" width="360" height="640"></canvas>
+<div id="close" title="Скрыть"></div>
+<script src="font.js"></script>
+<script src="mood.js"></script>
+<script src="audio.js"></script>
+<script src="dancer.js"></script>
+<script src="draw.js"></script>
+</body>
+</html>

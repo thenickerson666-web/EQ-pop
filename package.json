@@ -1,0 +1,54 @@
+{
+  "name": "eq-pop",
+  "productName": "EQ Pop",
+  "version": "0.6.0",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "description": "Pixel mixer with a dancer that reacts to the music playing on the computer",
+  "author": "EQ Pop",
+  "license": "MIT",
+  "build": {
+    "appId": "app.eqpop",
+    "productName": "EQ Pop",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "bin/loopback.exe",
+        "to": "loopback.exe"
+      },
+      {
+        "from": "dancer",
+        "to": "dancer"
+      },
+      {
+        "from": "config.json",
+        "to": "config.json"
+      },
+      {
+        "from": "browser-extension",
+        "to": "browser-extension"
+      }
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "artifactName": "EQPop-Setup.exe"
+    }
+  }
+}

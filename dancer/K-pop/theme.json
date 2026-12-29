@@ -1,0 +1,11 @@
+{
+  "title": "K-POP",
+  "hearts": true,
+  "lights": ["#ff5fb7", "#b58cff", "#6ee7ff"],
+  "colors": {
+    "bg": "#f48fc8", "lane": "#e877ba", "bar": "#3b1c5c", "edge": "#a45fd0", "ink": "#1d0c2e",
+    "white": "#fffafd", "light": "#ffe3f4", "yellow": "#ffe27a", "gold": "#d9a8ff",
+    "orange": "#ff3f9e", "red": "#d11f78", "dark": "#6e1650", "green": "#6ee7ff",
+    "purple": "#5b2a86", "night": "#22103a"
+  }
+}

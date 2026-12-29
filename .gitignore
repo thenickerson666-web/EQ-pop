@@ -1,0 +1,6 @@
+node_modules/
+bin/
+dist/
+*.vsix
+/street-dancer-*.png
+/dancer/Kessy Cry/

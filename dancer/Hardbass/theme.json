@@ -1,0 +1,11 @@
+{
+  "title": "HARDBASS",
+  "stripes": true,
+  "lights": ["#ffffff", "#3f7bff", "#ff3b3b"],
+  "colors": {
+    "bg": "#26345e", "lane": "#2e3f70", "bar": "#0d1226", "edge": "#7c8bb8", "ink": "#06080f",
+    "white": "#ffffff", "light": "#d7def2", "yellow": "#e8edf8", "gold": "#aeb8d4",
+    "orange": "#ff3b3b", "red": "#b3121f", "dark": "#53101a", "green": "#6fe06f",
+    "purple": "#1c2647", "night": "#0a0e1d"
+  }
+}

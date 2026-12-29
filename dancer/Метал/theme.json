@@ -1,0 +1,10 @@
+{
+  "title": "METAL",
+  "horns": true,
+  "lights": ["#ff1f1f", "#ff8a00", "#b30000"],
+  "colors": {
+    "bg": "#1b1b22", "lane": "#242430", "bar": "#0c0c10", "edge": "#6b6b78",
+    "yellow": "#ffb12b", "gold": "#b9bcc8", "orange": "#ff3b1f", "red": "#a80f0f",
+    "dark": "#4a0a0a", "purple": "#3a0f16", "night": "#0c0608"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "TIKTOK",
+  "hearts": true,
+  "lights": ["#25f4ee", "#fe2c55", "#ffffff"],
+  "colors": {
+    "bg": "#15151c", "lane": "#20202a", "bar": "#050508", "edge": "#25a9a6", "ink": "#000000",
+    "white": "#ffffff", "light": "#d8fffd", "yellow": "#25f4ee", "gold": "#8fdedb",
+    "orange": "#fe2c55", "red": "#c11a3d", "dark": "#4d0b1a", "green": "#25f4ee",
+    "purple": "#22222e", "night": "#0b0b10"
+  }
+}
